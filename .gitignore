@@ -48,6 +48,8 @@ temp/
 
 # Config files with secrets (keep template)
 config.yml
+config.local.yml
+docker-compose.local.yml
 !config.yml.example
 
 # Test coverage
