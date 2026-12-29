@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        go-version: [1.21, 1.22]
+        go-version: ['1.26.x', '1.27.x']
 
     steps:
       - name: Checkout code
@@ -52,7 +52,7 @@ jobs:
         run: go test -v -race -coverprofile=coverage.txt -covermode=atomic ./...
 
       - name: Upload coverage to Codecov
-        if: matrix.go-version == '1.22'
+        if: matrix.go-version == '1.27.x'
         uses: codecov/codecov-action@v3
         with:
           file: ./coverage.txt
@@ -70,7 +70,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: 1.22
+          go-version: '1.27.x'
 
       - name: Cache Go modules
         uses: actions/cache@v4
@@ -116,7 +116,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: 1.22
+          go-version: '1.27.x'
 
       - name: Run Gosec Security Scanner
         uses: securecodewarrior/github-action-gosec@master
@@ -138,7 +138,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: 1.22
+          go-version: '1.27.x'
 
       - name: Run golangci-lint
         uses: golangci/golangci-lint-action@v3
