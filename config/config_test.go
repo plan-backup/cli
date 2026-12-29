@@ -78,8 +78,9 @@ func TestConfigValidation(t *testing.T) {
 	// Test valid config
 	validConfig := &Config{
 		General: GeneralConfig{
-			Mode:         "manual",
-			BackupPrefix: "test",
+			Mode:            "manual",
+			BackupPrefix:    "test",
+			DefaultDatabase: "arangodb",
 		},
 		Database: DatabaseConfig{
 			ArangoDB: ArangoDBConfig{

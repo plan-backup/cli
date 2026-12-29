@@ -472,4 +472,3 @@ func (s *S3Storage) parseBackupKey(key string) (*BackupMetadata, error) {
 
 	return &metadata, nil
 }
-

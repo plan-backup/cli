@@ -47,10 +47,10 @@ type SQLiteConfig struct {
 
 // PostgreSQLConfig represents PostgreSQL specific configuration
 type PostgreSQLConfig struct {
-	Host     string   `mapstructure:"host"`
-	Port     int      `mapstructure:"port"`
-	Username string   `mapstructure:"username"`
-	Password string   `mapstructure:"password"`
+	Host      string   `mapstructure:"host"`
+	Port      int      `mapstructure:"port"`
+	Username  string   `mapstructure:"username"`
+	Password  string   `mapstructure:"password"`
 	Databases []string `mapstructure:"databases"` // Array of database names
 }
 
